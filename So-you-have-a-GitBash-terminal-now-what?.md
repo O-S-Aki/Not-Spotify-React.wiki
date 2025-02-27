@@ -37,7 +37,8 @@ These are the big ones! The ones you've been waiting for!
 
 > Commits etc.
 > ```bash
-> git add . # Adds the untracked files to be commit
+> git add . # Stages file to be committed
+> git add -A # Adds all files (including untracked) to be commited
 > git commit -m "My Epic Message" # Commits all tracked branches with the message (Make sure to close the "" or you will just go to a new line)
 > git log # Shows the previous commits 
 > git status # Files that are currently changed but not commited
