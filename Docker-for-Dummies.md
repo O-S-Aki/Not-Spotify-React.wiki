@@ -6,6 +6,8 @@ POV: You before reading this *unofficial* doc
 
 ## Enough with the jokes let rock on (pardon the pun)!
 
+> ![INFO] Install docker [here](https://docs.docker.com/desktop/setup/install/windows-install/)
+
 Docker is a containerisation tool; this simple means we take code and put it in a self managed container. This container has all the instruction on how to run the code. Docker has alot of lingo to get used to such as: containers, images, volumes etc.
 Lets define some:
 
