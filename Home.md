@@ -7,3 +7,14 @@ I will try to think of more stuff to put here
 - [Common commands](https://github.com/O-S-Aki/Not-Spotify-React/wiki/So-you-have-a-GitBash-terminal-now-what%3F)
 
 - [Intro to Docker](https://github.com/O-S-Aki/Not-Spotify-React/wiki/Docker-for-Dummies)
+
+
+List of things to write up
+
+- [ ] Git Branching
+- [ ] Git Branch Control 
+- [ ] GitOps
+- [ ] Infrastructure Intro
+- [ ] CI/CD Workflows
+- [ ] TDD, Mutation Testing
+
